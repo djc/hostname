@@ -1,7 +1,8 @@
-windows_link::link!("kernel32.dll" "system" fn GetComputerNameExW(nametype : COMPUTER_NAME_FORMAT, lpbuffer : PWSTR, nsize : *mut u32) -> BOOL);
+windows_link::link!("kernel32.dll" "system" fn GetComputerNameExW(nametype : COMPUTER_NAME_FORMAT, lpbuffer : PWSTR, nsize : LPDWORD) -> BOOL);
 windows_link::link!("kernel32.dll" "system" fn SetComputerNameExW(nametype : COMPUTER_NAME_FORMAT, lpbuffer : PCWSTR) -> BOOL);
 pub type BOOL = i32;
 pub type COMPUTER_NAME_FORMAT = i32;
 pub const ComputerNamePhysicalDnsHostname: COMPUTER_NAME_FORMAT = 5;
+pub type LPDWORD = *mut u32;
 pub type PCWSTR = *const u16;
 pub type PWSTR = *mut u16;

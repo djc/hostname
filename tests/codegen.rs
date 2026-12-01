@@ -17,7 +17,6 @@ fn gen_bindings() {
         .filter("GetComputerNameExW")
         .filter("SetComputerNameExW")
         .output("src/windows/bindings.rs")
-        .flat()
         .sys()
         .dead_code()
         .write();
