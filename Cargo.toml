@@ -27,7 +27,7 @@ windows-link = "0.101"
 [dev-dependencies]
 similar-asserts = { version = "2.0.0" }
 version-sync = "0.9"
-windows-bindgen = "0.103"
+windows-bindgen = "0.104"
 
 [package.metadata.docs.rs]
 features = ["set"]
